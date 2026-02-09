@@ -1,8 +1,7 @@
-<<<<<<< HEAD
 h1{
 font-size: 30px;
 text-align: center;
-color: #de7471
+color: #de7471;
 }
 
 p{
@@ -13,20 +12,4 @@ font-family: Helvetica, sans-serif;
 
 body {
 background-color: #007471;
-=======
-h1{
-font-size: 30px;
-text-align: center;
-color: #de7471
-}
-
-p{
-font-size: 20px;
-text-align: left;
-font-family: Helvetica, sans-serif;
-}
-
-body {
-background-color: #007471;
->>>>>>> 2f64f71 (Initial commit)
 }
